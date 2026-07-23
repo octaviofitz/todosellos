@@ -221,6 +221,10 @@
     margin: 0;
     padding: 1rem 0;
   }
+
+  .infoproductos .container .card #chapas{
+    font-size: 1.4vw;
+  }
 }
 
 /* >=1440px mantenemos el patrón */

@@ -67,6 +67,17 @@ function InfoProductos() {
           <p className='subtitulo'>LLAVEROS</p>
         </Link>
 
+        <Link to="/categoria/chapas" className="card">
+          <div>
+            <img
+              className="img"
+              src="/img/Productos/Chapas/ChapasMascotas.webp"
+              alt="Chapas Identificatorias"
+            />
+          </div>
+          <p className='subtitulo' id='chapas'>CHAPAS IDENTIFICATORIAS</p>
+        </Link>
+
       </div>
     </section>
   );

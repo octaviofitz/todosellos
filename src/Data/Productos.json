@@ -237,11 +237,11 @@
 
     {
       "id": "boli7",
-      "title": "Grabado en Boligrafo Prestige",
-      "description": "El bolígrafo Prestige grabado es una opción elegante y sofisticada para quienes buscan un detalle único y personalizado. Su acabado metálico en tono oscuro, combinado con detalles cromados, le otorga un estilo moderno y profesional. El grabado láser sobre su superficie realza cualquier nombre, cargo o logotipo con gran precisión, logrando un contraste atractivo y duradero. Presentado en un estuche de regalo, se convierte en la elección ideal para obsequios empresariales, reconocimientos o momentos especiales, transmitiendo distinción y buen gusto en cada trazo.",
-      "price": 13000,
+      "title": "Bolígrafo Prestige",
+      "description": "Elegante bolígrafo Prestige presentado en estuche individual, ideal para regalos corporativos, institucionales o personales. Su diseño sofisticado y moderno combina materiales de alta calidad con un acabado fino que garantiza estilo y distinción en cada escritura. Suave al trazo y cómodo en mano, es una opción perfecta para quienes buscan un accesorio práctico y con presencia.",
+      "price": 15000,
       "category": "Boligrafos",
-      "image": "/img/Productos/Boligrafos/Prestige.webp"
+      "image": "/img/Productos/Boligrafos/BoligrafoPrestige.webp"
     },
     
 
@@ -254,26 +254,10 @@
       "image": "/img/Productos/Boligrafos/JotterDorado.webp"
     },
 
+   
+
     {
       "id": "boli9",
-      "title": "Bolígrafo Prestige",
-      "description": "Elegante bolígrafo Prestige presentado en estuche individual, ideal para regalos corporativos, institucionales o personales. Su diseño sofisticado y moderno combina materiales de alta calidad con un acabado fino que garantiza estilo y distinción en cada escritura. Suave al trazo y cómodo en mano, es una opción perfecta para quienes buscan un accesorio práctico y con presencia.",
-      "price": 13000,
-      "category": "Boligrafos",
-      "image": "/img/Productos/Boligrafos/BoligrafoPrestige.webp"
-    },
-
-    {
-      "id": "boli10",
-      "title": "Bolígrafo Prestige",
-      "description": "Elegante bolígrafo Prestige presentado en estuche individual, ideal para regalos corporativos, institucionales o personales. Su diseño sofisticado y moderno combina materiales de alta calidad con un acabado fino que garantiza estilo y distinción en cada escritura. Suave al trazo y cómodo en mano, es una opción perfecta para quienes buscan un accesorio práctico y con presencia.",
-      "price": 13000,
-      "category": "Boligrafos",
-      "image": "/img/Productos/Boligrafos/BoligrafoPrestige2.jpeg"
-    },
-
-    {
-      "id": "boli11",
       "title": "Bolígrafo con cartón reciclable",
       "description": "Bolígrafo ecológico con cuerpo de cartón reciclable y detalles plásticos de colores. Incluye grabado personalizado por láser, ideal para nombres, frases o logotipos. Su diseño liviano y cómodo lo convierte en una excelente opción para regalos, eventos o uso diario, combinando practicidad con un compromiso sustentable.",
       "price": 2500,
@@ -282,13 +266,51 @@
     },
 
     {
-      "id": "boli12",
+      "id": "boli10",
       "title": "Bolígrafo Micro Colón",
       "description": "El Micro VIP Colón es un bolígrafo elegante y moderno, diseñado para quienes valoran la calidad y el buen estilo. Su acabado metálico le da una apariencia profesional, mientras que el grip antideslizante asegura una escritura cómoda y precisa. Ofrece un trazo suave y confiable, ideal para el uso diario o como obsequio empresarial. Se presenta en estuche individual, lo que lo convierte en una excelente opción para regalos o promociones de alto nivel.",
       "price": 25000,
       "category": "Boligrafos",
       "image": "/img/Productos/Boligrafos/BoligrafoColon.webp"
     },
+
+    {
+      "id": "boli11",
+      "title": "Bolígrafo Prestige Londres",
+      "description": "El bolígrafo Prestige Londres combina un diseño moderno y elegante con una excelente calidad de terminación, convirtiéndose en una opción ideal para regalos corporativos, reconocimientos o presentes personales. Fabricado con cuerpo metálico en acabado gris mate y detalles cromados, ofrece una apariencia sofisticada y una escritura cómoda y precisa. Se presenta en un estuche de lujo con interior aterciopelado, que realza su presentación y lo hace perfecto para obsequiar. Además, puede personalizarse mediante grabado láser con nombres, cargos, logotipos o mensajes, logrando un detalle exclusivo y duradero para cada ocasión.",
+      "price": 25000,
+      "category": "Boligrafos",
+      "image": "/img/Productos/Boligrafos/BoligrafoPrestigeLondres.webp"
+    },
+
+    {
+      "id": "boli12",
+      "title": "Bolígrafo Prestige Madrid",
+      "description": "El bolígrafo Prestige Madrid combina un diseño moderno y elegante con una excelente calidad de terminación, convirtiéndose en una opción ideal para regalos corporativos, reconocimientos o presentes personales. Fabricado con cuerpo metálico en acabado gris mate y detalles cromados, ofrece una apariencia sofisticada y una escritura cómoda y precisa. Se presenta en un estuche de lujo con interior aterciopelado, que realza su presentación y lo hace perfecto para obsequiar. Además, puede personalizarse mediante grabado láser con nombres, cargos, logotipos o mensajes, logrando un detalle exclusivo y duradero para cada ocasión.",
+      "price": 25000,
+      "category": "Boligrafos",
+      "image": "/img/Productos/Boligrafos/BoligrafoPrestigeMadrid.webp"
+    },
+
+    {
+      "id": "boli13",
+      "title": "Bolígrafo Prestige Milán",
+      "description": "El bolígrafo Prestige Milán combina un diseño moderno y elegante con una excelente calidad de terminación, convirtiéndose en una opción ideal para regalos corporativos, reconocimientos o presentes personales. Fabricado con cuerpo metálico en acabado gris mate y detalles cromados, ofrece una apariencia sofisticada y una escritura cómoda y precisa. Se presenta en un estuche de lujo con interior aterciopelado, que realza su presentación y lo hace perfecto para obsequiar. Además, puede personalizarse mediante grabado láser con nombres, cargos, logotipos o mensajes, logrando un detalle exclusivo y duradero para cada ocasión.",
+      "price": 25000,
+      "category": "Boligrafos",
+      "image": "/img/Productos/Boligrafos/BoligrafoPrestigeMilan.webp"
+    },
+
+    {
+      "id": "boli14",
+      "title": "Bolígrafo Prestige Ginebra",
+      "description": "El bolígrafo Prestige Ginebra combina un diseño moderno y elegante con una excelente calidad de terminación, convirtiéndose en una opción ideal para regalos corporativos, reconocimientos o presentes personales. Fabricado con cuerpo metálico en acabado gris mate y detalles cromados, ofrece una apariencia sofisticada y una escritura cómoda y precisa. Se presenta en un estuche de lujo con interior aterciopelado, que realza su presentación y lo hace perfecto para obsequiar. Además, puede personalizarse mediante grabado láser con nombres, cargos, logotipos o mensajes, logrando un detalle exclusivo y duradero para cada ocasión.",
+      "price": 25000,
+      "category": "Boligrafos",
+      "image": "/img/Productos/Boligrafos/BoligrafoPrestigeGinebra.webp"
+    },
+
+
 
 
 
@@ -476,7 +498,7 @@
       "id": "plac1",
       "title": "Placa Profesional: bicapa plateada + madera + caja",
       "description": "Placa con terminación elegante y duradera, realizada en bicapa plateada montada sobre base de madera lustrada y presentada en caja para mayor protección. Un diseño sobrio y distinguido que la convierte en la opción ideal para homenajes, reconocimientos o recordatorios especiales. Su acabado metálico resalta el grabado, asegurando un mensaje claro y perdurable en el tiempo, mientras que la madera aporta calidez y presencia. Perfecta para instituciones, empresas o particulares que buscan un recuerdo con calidad y estilo.",
-      "price": 70000,
+      "price": 80000,
       "category": "PlacasProfesionales",
       "image": "/img/Productos/PlacasProfesionales/BicapaPlateada.webp"
     },
@@ -485,7 +507,7 @@
       "id": "plac2",
       "title": "Bicapa Dorada + Caja + Madera",
       "description": "Placa con un estilo elegante y distinguido, fabricada en bicapa dorada sobre base de madera lustrada y presentada en caja. Su acabado metálico brillante resalta cada detalle del grabado, convirtiéndola en la elección ideal para aniversarios, reconocimientos, homenajes o celebraciones institucionales. La combinación de la calidez de la madera con el brillo del dorado transmite prestigio y solemnidad, asegurando que el mensaje perdure en el tiempo y se convierta en un recuerdo memorable.",
-      "price": 70000,
+      "price": 80000,
       "category": "PlacasProfesionales",
       "image": "/img/Productos/PlacasProfesionales/BicapaDorada.webp"
     },
@@ -506,6 +528,30 @@
       "price": 85000,
       "category": "PlacasProfesionales",
       "image": "/img/Productos/PlacasProfesionales/AcrilicoMaderaCaja.webp"
+    },
+
+
+
+
+
+    {
+      "id": "chapa1",
+      "title": "Chapas identificatorias para mascotas",
+      "description": "La chapa identificatoria para mascotas es una forma práctica y segura de facilitar su identificación en caso de extravío. Fabricada en aluminio anodizado de alta calidad, es liviana, resistente y cómoda para el uso diario. Está disponible en una amplia variedad de colores, formas y tamaños, con grabado láser permanente que no se desgasta con el tiempo. Puede personalizarse con el nombre de la mascota, números de contacto y el texto que desees, adaptándose a todo tipo de mascotas. Una solución duradera, funcional y totalmente personalizada para brindar mayor seguridad y tranquilidad.",
+      "price": 6500,
+      "category": "Chapas",
+      "image": "/img/Productos/Chapas/ChapasMascotas.webp"
+    },
+
+    {
+      "id": "chapa2",
+      "title": "Chapas identificatorias personalizadas",
+      "description": "La chapa identificatoria para personal es una solución práctica y profesional para identificar empleados, colaboradores, visitantes o cualquier integrante de una organización. Fabricada con materiales de alta calidad y grabado de excelente definición, permite personalizar nombres, cargos, logotipos y cualquier información necesaria para una identificación clara y duradera. Disponible en diferentes colores, acabados y formatos, se adapta a la identidad visual de empresas, comercios, instituciones, eventos y establecimientos de todo tipo. Su diseño elegante y resistente la convierte en una opción ideal para el uso diario, brindando una imagen profesional y una identificación confiable.",
+      "price": 6500,
+      "category": "Chapas",
+      "image": "/img/Productos/Chapas/ChapasRopa.webp"
     }
+
+
   ]
   

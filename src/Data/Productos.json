@@ -310,6 +310,15 @@
       "image": "/img/Productos/Boligrafos/BoligrafoPrestigeGinebra.webp"
     },
 
+    {
+      "id": "boli15",
+      "title": "Bolígrafo metálico grabado + estuche de cartón",
+      "description": "Bolígrafo metálico con grabado láser personalizado y estuche de cartón para presentarlo. Disponible en varios colores, con detalles cromados y una escritura suave. Podés grabarle nombres, frases o logos, logrando un detalle prolijo y duradero. Ideal para regalos corporativos, eventos, egresados o souvenirs.",
+      "price": 6900,
+      "category": "Boligrafos",
+      "image": "/img/Productos/Boligrafos/BoligrafoEstucheCarton.webp"
+    },
+
 
 
 
@@ -409,16 +418,17 @@
     {
       "id": "grab10",
       "title": "Mate Imperial Acero + Grabado + Bombilla + Caja (opcional)",
-      "description": "Mate Imperial de acero con elegante grabado en virola, forrado en material simil cuero y presentado con bombilla de acero incluida. Un diseño clásico y sofisticado, ideal para regalar o disfrutar todos los días. La caja de presentación es opcional y tiene un precio de $10.000.",
+      "description": "Mate Imperial de acero con elegante grabado en virola, forrado en material simil cuero y presentado con bombilla de acero incluida. Un diseño clásico y sofisticado, ideal para regalar o disfrutar todos los días. La caja de presentación es opcional y tiene un precio de $16.000.",
       "price": 45000,
       "category": "Grabados",
-      "image": "/img/Productos/Grabados/Mate3.webp"
+      "image": "/img/Productos/Grabados/MateImperialAcero.webp",
+      "extraImages": ["/img/Productos/Grabados/Mate3.webp"]
     },
 
     {
       "id": "grab11",
       "title": "Imperial Bronce + Grabado + Bombilla + Caja (opcional)",
-      "description": "Mate Imperial de Bronce con elegante grabado en virola, forrado en material simil cuero y presentado con bombilla de acero incluida. Un diseño clásico y sofisticado, ideal para regalar o disfrutar todos los días. La caja de presentación es opcional y tiene un precio de $10.000.",
+      "description": "Mate Imperial de Bronce con elegante grabado en virola, forrado en material simil cuero y presentado con bombilla de acero incluida. Un diseño clásico y sofisticado, ideal para regalar o disfrutar todos los días. La caja de presentación es opcional y tiene un precio de $16.000.",
       "price": 45000,
       "category": "Grabados",
       "image": "/img/Productos/Grabados/Mate4.webp"
@@ -427,37 +437,41 @@
     {
       "id": "grab12",
       "title": "Mate Algarrobo + Grabado + Bombilla + Caja (opcional)",
-      "description": "Mate de Algarrobo con terminación brillante y vetas naturales que resaltan la belleza de la madera. Incluye grabado personalizado y bombilla de acero inoxidable, combinando tradición y estilo en una pieza única. Ideal para regalar o para disfrutar del mate de todos los días. La caja de presentación es opcional y tiene un precio de $10.000",
+      "description": "Mate de Algarrobo con terminación brillante y vetas naturales que resaltan la belleza de la madera. Incluye grabado personalizado y bombilla de acero inoxidable, combinando tradición y estilo en una pieza única. Ideal para regalar o para disfrutar del mate de todos los días. La caja de presentación es opcional y tiene un precio de $16.000",
       "price": 26000,
       "category": "Grabados",
-      "image": "/img/Productos/Grabados/Mate5.webp"
+      "image": "/img/Productos/Grabados/MateAlgarroboGrabado.webp",
+      "extraImages": ["/img/Productos/Grabados/Mate5.webp"]
     },
 
     {
       "id": "grab13",
       "title": "Mate Imperial + Grabado + Bombilla + Caja (opcional)",
-      "description": "Mate Imperial forrado en simil cuero con virola de estilo tradicional y grabado personalizado. Incluye bombilla de acero inoxidable y ofrece una presentación elegante, ideal para regalo o para disfrutar unos buenos mates. Caja de presentación opcional por $10.000. Calidad, diseño y personalización en un solo producto.",
+      "description": "Mate Imperial forrado en simil cuero con virola de estilo tradicional y grabado personalizado. Incluye bombilla de acero inoxidable y ofrece una presentación elegante, ideal para regalo o para disfrutar unos buenos mates. Caja de presentación opcional por $16.000. Calidad, diseño y personalización en un solo producto.",
       "price": 40000,
       "category": "Grabados",
-      "image": "/img/Productos/Grabados/Mate6.webp"
+      "image": "/img/Productos/Grabados/MateImperialNegroDorado.webp",
+      "extraImages": ["/img/Productos/Grabados/Mate6.webp"]
     },
 
     {
       "id": "grab14",
       "title": "Mate Imperial + Grabado + Bombilla + Caja (opcional)",
-      "description": "Mate Imperial forrado en simil cuero con elegante virola labrada y grabado personalizado. Incluye bombilla de acero inoxidable, combinando tradición, estilo y durabilidad. Ideal para regalar o disfrutar de cada mate con un toque único y personalizado. Caja de presentación opcional por $10.000.",
+      "description": "Mate Imperial forrado en simil cuero con elegante virola labrada y grabado personalizado. Incluye bombilla de acero inoxidable, combinando tradición, estilo y durabilidad. Ideal para regalar o disfrutar de cada mate con un toque único y personalizado. Caja de presentación opcional por $16.000.",
       "price": 40000,
       "category": "Grabados",
-      "image": "/img/Productos/Grabados/Mate7.webp"
+      "image": "/img/Productos/Grabados/MateImperialCalabaza.webp",
+      "extraImages": ["/img/Productos/Grabados/Mate7.webp"]
     },
 
     {
       "id": "grab15",
       "title": "Mate Algarrobo Imperial + Grabado + Bombilla + Caja (opcional)",
-      "description": "Mate Algarrobo Imperial con terminación brillante que resalta las vetas naturales de la madera y elegante virola labrada. Incluye grabado personalizado y bombilla de acero inoxidable, logrando una combinación perfecta entre tradición, calidad y distinción. Ideal para regalo o para disfrutar de un mate único todos los días. Caja de presentación opcional por un precio de $10.000",
+      "description": "Mate Algarrobo Imperial con terminación brillante que resalta las vetas naturales de la madera y elegante virola labrada. Incluye grabado personalizado y bombilla de acero inoxidable, logrando una combinación perfecta entre tradición, calidad y distinción. Ideal para regalo o para disfrutar de un mate único todos los días. Caja de presentación opcional por un precio de $16.000",
       "price": 30000,
       "category": "Grabados",
-      "image": "/img/Productos/Grabados/Mate8.webp"
+      "image": "/img/Productos/Grabados/SetMateAlgarrobo.webp",
+      "extraImages": ["/img/Productos/Grabados/Mate8.webp"]
     },
 
     {
@@ -467,6 +481,42 @@
       "price": 7000,
       "category": "Grabados",
       "image": "/img/Productos/Grabados/Identificador.webp"
+    },
+
+    {
+      "id": "grab17",
+      "title": "Mate de calabaza con virola grabada",
+      "description": "Mate de calabaza forrado en simil cuero con virola de acero inoxidable grabada con láser. Podés personalizar la virola con nombres, logos, escudos o frases, logrando un mate único y duradero. Su base de apoyo le da estabilidad y una presentación prolija. Ideal para regalar, para empresas que quieran sumar su marca o para disfrutar de un mate con identidad propia.",
+      "price": 32000,
+      "category": "Grabados",
+      "image": "/img/Productos/Grabados/MateCalabaza.webp"
+    },
+
+    {
+      "id": "grab18",
+      "title": "Mates Imperiales blanco y rosa + Grabado",
+      "description": "Mate Imperial forrado en cuero blanco o rosa, con virola labrada de estilo tradicional y grabado personalizado incluido. Una versión delicada y moderna del clásico imperial, con costura decorativa y base de apoyo. Elegí tu color y personalizalo con nombres, iniciales o frases. Ideal para regalar en cumpleaños, aniversarios o fechas especiales.",
+      "price": 45000,
+      "category": "Grabados",
+      "image": "/img/Productos/Grabados/MatesImperialesBlancoRosa.webp"
+    },
+
+    {
+      "id": "grab19",
+      "title": "Mate térmico de acero con cuerpo grabado",
+      "description": "Mate térmico de acero inoxidable de doble pared, que mantiene la temperatura y no se calienta por fuera. El cuerpo se graba con láser con el diseño que elijas: nombres, frases, logos o ilustraciones. Práctico, resistente y fácil de limpiar, es ideal para el uso diario o como regalo personalizado. Disponible en negro y rosa.",
+      "price": 12000,
+      "category": "Grabados",
+      "image": "/img/Productos/Grabados/MateTermico.webp"
+    },
+
+    {
+      "id": "grab20",
+      "title": "Mate de PVC con virola de acero + Grabado",
+      "description": "Mate de PVC con virola de acero inoxidable y grabado personalizado incluido. Liviano, resistente y fácil de limpiar, con base de apoyo que le da estabilidad. La virola se graba con láser con nombres, frases o diseños a elección. Disponible en verde, rosa y blanco, es una opción accesible y original para regalar o para el día a día.",
+      "price": 18000,
+      "category": "Grabados",
+      "image": "/img/Productos/Grabados/MatePVC.webp"
     },
 
 
@@ -480,7 +530,8 @@
       "description": "Estos llaveros están fabricados en acrílico transparente y grabados con láser de alta precisión, lo que les otorga un acabado elegante y duradero. Son livianos, resistentes y permiten destacar logos, escudos o diseños personalizados con gran detalle. Una opción ideal para egresados, instituciones, empresas o como recuerdo especial, combinando practicidad con un estilo moderno y distintivo.",
       "price": 1300,
       "category": "Llaveros",
-      "image": "/img/Productos/Llaveros/Acrilico.webp"
+      "image": "/img/Productos/Llaveros/MedallasAcrilico.webp",
+      "extraImages": ["/img/Productos/Llaveros/Acrilico.webp"]
     },
     {
       "id": "llav2",

@@ -519,6 +519,24 @@
       "image": "/img/Productos/Grabados/MatePVC.webp"
     },
 
+    {
+      "id": "grab21",
+      "title": "Vaso térmico Quencher 1.2 lts",
+      "description": "Vaso térmico Quencher de 1.2 litros con doble pared de acero inoxidable, que mantiene tus bebidas frías por más tiempo y también conserva el calor. Tiene manija ergonómica, tapa con cierre y sorbete de acero incluido. Disponible en blanco, negro, naranja, rojo, verde y gris. Podés personalizarlo con grabado láser con nombres, frases o logos, ideal para regalar o para acompañarte todo el día.",
+      "price": 35000,
+      "category": "Grabados",
+      "image": "/img/Productos/Grabados/VasosTermicos.webp"
+    },
+
+    {
+      "id": "grab22",
+      "title": "Vaso térmico cafetero",
+      "description": "Vaso térmico cafetero de acero inoxidable con doble pared y tapa con cierre, ideal para llevar tu café, té o mate cocido a todos lados manteniendo la temperatura. Compacto, resistente y fácil de transportar. Disponible en negro y azul. Podés personalizarlo con grabado láser con nombres, frases o logos, una opción práctica y original para regalar.",
+      "price": 22000,
+      "category": "Grabados",
+      "image": "/img/Productos/Grabados/VasosTermicos.webp"
+    },
+
 
 
 

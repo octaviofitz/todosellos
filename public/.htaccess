@@ -1,0 +1,10 @@
+# React Router: cualquier ruta que no sea un archivo real (p. ej. /categoria/sellos)
+# se sirve con index.html, así al actualizar la página no da 404.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>

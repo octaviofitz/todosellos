@@ -30,3 +30,121 @@
 
   
   
+/* ===== Toques de diseño ===== */
+.cart-modal .modal-content {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(20, 34, 41, 0.25);
+}
+
+.cart-modal .modal-header {
+  border-bottom: 1px solid #e6eef0;
+  padding: 1.1rem 1.5rem;
+}
+
+.cart-modal .modal-title {
+  font-weight: 800;
+  color: var(--azul);
+}
+
+.cart-modal .modal-body {
+  padding: 1.25rem 1.5rem;
+}
+
+.cart-modal .modal-footer {
+  border-top: 1px solid #e6eef0;
+  padding: 1rem 1.5rem;
+}
+
+.cart-item {
+  padding: 0.6rem;
+  border-radius: 12px;
+  background: #f6f9f9;
+}
+
+.cart-item-img {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.cart-item-title {
+  font-weight: 600;
+  color: #26343b;
+  line-height: 1.3;
+}
+
+.cart-item-qty {
+  color: #5b6b73;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.cart-item-subtotal {
+  color: var(--azul);
+}
+
+.cart-item-quitar {
+  min-height: 36px;
+  border-radius: 999px;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 1.3rem;
+  color: var(--azul);
+}
+
+.cart-total span:last-child {
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.cart-vacio {
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+.cart-vacio p {
+  margin: 0;
+  font-weight: 700;
+  color: #26343b;
+}
+
+.cart-vacio .cart-vacio-sub {
+  margin-top: 0.35rem;
+  font-weight: 400;
+  color: #5b6b73;
+}
+
+.cart-modal .form-label {
+  font-weight: 700;
+  color: #33424a;
+}
+
+.cart-modal .form-control,
+.cart-modal .form-select {
+  min-height: 46px;
+  border-radius: 10px;
+}
+
+.cart-modal .modal-footer .btn {
+  min-height: 44px;
+  border-radius: 999px;
+  padding: 0.5rem 1.4rem;
+  font-weight: 700;
+}
+
+.cart-modal .cart-pedido {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #1a7f45;
+  border-color: #1a7f45;
+}

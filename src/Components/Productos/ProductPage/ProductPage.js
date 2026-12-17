@@ -1,10 +1,11 @@
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams, useNavigate, Link } from "react-router-dom";
 import { useCart } from "../../../Context/CartContext";
 import { Button } from "react-bootstrap";
 import products from "../../../Data/Productos.json";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
+import Galeria from "./Galeria";
 import "./productPage.css";
 
 export default function ProductPage() {
@@ -13,7 +14,14 @@ export default function ProductPage() {
   const navigate = useNavigate();
   const product = products.find((p) => p.id === id);
 
-  if (!product) return <p>Producto no encontrado.</p>;
+  if (!product) {
+    return (
+      <div className="producto-no-encontrado">
+        <p>Producto no encontrado.</p>
+        <Link to="/">Volver al inicio</Link>
+      </div>
+    );
+  }
 
   const handleAddToCart = () => {
     addToCart(product);
@@ -32,7 +40,7 @@ export default function ProductPage() {
   };
 
   return (
-    <article>
+    <article className="productoDetalle">
       {/* Contenedor del botón atrás */}
       <div className="contenedor-botonatras">
         <Button
@@ -40,7 +48,7 @@ export default function ProductPage() {
           className="botonatras"
           onClick={() => navigate(-1)}
         >
-          ← Volver atrás
+          <span aria-hidden="true">←</span> Volver atrás
         </Button>
       </div>
 
@@ -48,21 +56,27 @@ export default function ProductPage() {
 
         <div className="conteinerGeneral">
 
-        <div className="contenedorImagen">
-
-          <img src={product.image} alt={product.title} className="img" />
-
-          </div>
+          <Galeria
+            key={product.id}
+            imagenes={[product.image, ...(product.extraImages || [])]}
+            titulo={product.title}
+          />
 
           <div className="contenedorData">
-
-          <h2 className="titulo">{product.title}</h2> 
+            <span className="section-eyebrow">{product.category}</span>
+            <h2 className="titulo">{product.title}</h2>
 
             <p className="precio">${product.price.toLocaleString("es-AR")}</p>
 
             <p className="formaPago">
               Se puede abonar por transferencia, efectivo y tarjeta
             </p>
+
+            <ul className="medios-pago" aria-label="Medios de pago">
+              <li><i className="fas fa-exchange-alt" aria-hidden="true"></i> Transferencia</li>
+              <li><i className="fas fa-money-bill-wave" aria-hidden="true"></i> Efectivo</li>
+              <li><i className="far fa-credit-card" aria-hidden="true"></i> Tarjeta</li>
+            </ul>
 
             <Button
               variant="secondary"
@@ -72,20 +86,16 @@ export default function ProductPage() {
             >
               Agregar al carrito
             </Button>
-
-</div>
+          </div>
 
         </div>
 
-        
         <div className="containerCaracteristicas">
-        <p className="caracteristicas">Características:</p>
-        <p className="descripcion">{product.description}</p>
+          <p className="caracteristicas">Características:</p>
+          <p className="descripcion">{product.description}</p>
         </div>
 
-       
       </div>
-
 
       <ToastContainer />
     </article>

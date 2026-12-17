@@ -1,129 +1,275 @@
+/* ===== Barra de navegación ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
 .navbar {
-  background-color: white;
+  background-color: #fff;
+  border-bottom: 1px solid #e3eaec;
+  padding: 0.35rem 0;
+}
+
+/* Marca: logo + nombre */
+.navbar .navbar-brand {
+  gap: 0.75rem;
+  margin-right: 0;
+  padding: 0;
 }
 
 .navbar .logo {
-  width: 15vw;
-  margin: 0.25rem 1rem;
+  width: 56px;
+  height: 56px;
+  margin: 0;
 }
 
-/* Links del navbar */
+.navbar .marca {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.navbar .marca-nombre {
+  font-family: var(--font-titulos);
+  font-size: 1.65rem;
+  letter-spacing: 0.04em;
+  color: #1c282e;
+}
+
+.navbar .marca-bajada {
+  margin-top: 0.2rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5b6b73;
+}
+
+/* Links */
 .navbar .nav-link {
-  color: var(--azul) !important;
-  font-size: 1.15rem;
-  margin-left: 1.5rem;
-  font-weight: 500;
+  color: #1c282e !important;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
-.navbar .nav-link:hover{
-  color: var(--naranja)!important;
-  font-weight: 600;
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: var(--naranja-oscuro) !important;
 }
 
 /* Dropdown */
 .navbar .dropdown-menu {
-  border: none !important;
-  background-color: #f8f9fa !important;
+  border: 1px solid #e3eaec !important;
+  border-radius: 14px !important;
+  padding: 0.45rem !important;
+  background-color: #fff !important;
+  box-shadow: 0 18px 40px rgba(28, 40, 46, 0.14);
 }
 
 .navbar .dropdown-item {
-  cursor: pointer;
-  border-top: 1px solid #ccc;
-  margin: 0.5rem;
+  margin: 0 !important;
+  padding: 0.6rem 0.9rem !important;
+  border: none !important;
+  border-radius: 9px !important;
   font-weight: 600;
-  border-top: none; /* <-- Elimina cualquier borde superior */
+  color: #1c282e;
 }
 
-.navbar .dropdown-item:hover {
-  color: var(--naranja)!important;
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+  background-color: #f3f6f6 !important;
+  color: var(--naranja-oscuro) !important;
 }
 
-.navbar .dropdown-item:first-child {
-  border-top: none;
-}
-
-/* Emoji carrito */
-.cart-emoji {
-  font-size: 1.5rem;
-  cursor: pointer;
-}
-
-/* Contenedor del carrito */
+/* Botón del carrito (ícono SVG) */
 .cart-wrapper {
   position: relative;
-  margin-right: 0.35rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid #dde5e8;
+  border-radius: 12px;
+  background: #fff;
+  color: #1c282e;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-/* Badge del carrito */
+.cart-wrapper:hover {
+  background: #f3f6f6;
+  border-color: #c9d5d9;
+  color: var(--naranja-oscuro);
+}
+
 .cart-badge {
   position: absolute;
-  top: -5px;
-  right: -10px;
-  background: red;
-  color: white;
-  border-radius: 50%;
-  padding: 2px 6px;
-  font-size: 0.8rem;
-  font-weight: bold;
+  top: -7px;
+  right: -7px;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  box-shadow: 0 0 0 2px #fff;
+  background: var(--naranja-oscuro);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
   line-height: 1;
 }
 
-/* Mobile: acciones (carrito + hamburguesa) */
+/* Mobile: carrito + hamburguesa */
 .mobile-actions {
   gap: 0.75rem;
 }
 
-.navbar .dropdown-item:hover {
-  background-color: white!important; /* Color de fondo en hover, un gris muy claro */
-  color: #212529!important; /* Opcional: define el color del texto para el hover */
+.navbar .navbar-toggler {
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid #dde5e8;
+  border-radius: 12px;
 }
 
-@media (min-width: 768px) {
-  .navbar .logo {
-    width: 10vw;
-    margin: 0.25rem 1rem;
-  }
+.navbar .navbar-toggler:focus {
+  box-shadow: none;
 }
 
-@media (min-width: 1024px) {
-  .navbar .logo {
-    width: 85px;
-    margin: 0.1rem 1rem;
+/* Menú desplegado en mobile */
+@media (max-width: 1023.98px) {
+  .navbar .navbar-collapse {
+    margin-top: 0.75rem;
+    border-top: 1px solid #e3eaec;
   }
 
-  .cart-emoji {
-    margin-left: 1.5rem;
-  }
-
-  .navbar-expand-lg .navbar-nav .dropdown-menu{
-    margin-left: 18%;
+  .navbar .nav-link {
+    padding: 0.9rem 0.25rem;
+    border-bottom: 1px solid #eef2f3;
   }
 
   .navbar .dropdown-menu {
-    background-color: #f8f9fa !important;
-    border: none !important;
-    padding: 0.5rem;          /* crea el “aire” interno */
-    border-radius: 0.5rem;     /* opcional */
-    overflow: hidden;          /* evita que algo se asome por los bordes */
+    box-shadow: none;
+    border-width: 0 0 0 3px !important;
+    border-color: var(--naranja) !important;
+    border-radius: 0 !important;
+    margin: 0 0 0.5rem;
   }
-  
-  /* Los items SIN márgenes, que ocupen todo el ancho del menú */
-  .navbar .dropdown-item {
-    margin: 0 !important;      /* <- quita el hueco que te generaba la “mancha” */
-    padding: 0.6rem 0.9rem;     /* espacio interno del item */
-    border-top: none;
-    font-weight: 600;
-    border-radius: 0.35rem;     /* opcional, para hover redondeado */
-    color: var(--azul);
-  }
-  
-  /* Hover consistente (sin cambiar el ancho) */
-  .navbar .dropdown-item:hover,
-  .navbar .dropdown-item:focus {
-    background-color: #ffffff !important; /* o #eef1f4 si preferís un gris */
-    color: var(--naranja)!important;
-  }
-  
 }
 
+@media (max-width: 399.98px) {
+  .navbar .marca-bajada {
+    display: none;
+  }
+}
 
+/* ===== Escritorio ===== */
+@media (min-width: 1024px) {
+  .navbar {
+    padding: 0;
+    min-height: 84px;
+  }
+
+  .navbar > .container {
+    max-width: 1280px;
+    min-height: 84px;
+    padding: 0 2rem;
+  }
+
+  .navbar .logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .navbar .marca-nombre {
+    font-size: 1.9rem;
+  }
+
+  .navbar .navbar-nav {
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .navbar .nav-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 84px;
+    padding: 0 1rem !important;
+    font-size: 0.92rem;
+  }
+
+  /* barra inferior: hover y sección activa */
+  .navbar .nav-link::before {
+    content: "";
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    bottom: -1px;
+    height: 3px;
+    border-radius: 3px 3px 0 0;
+    background: var(--naranja);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s ease;
+  }
+
+  .navbar .nav-link:hover::before,
+  .navbar .is-active > .nav-link::before {
+    transform: scaleX(1);
+  }
+
+  .navbar .is-active > .nav-link {
+    color: var(--naranja-oscuro) !important;
+  }
+
+  .navbar .dropdown-menu {
+    margin-top: 0 !important;
+    min-width: 230px;
+  }
+
+  .nav-acciones {
+    gap: 0.9rem;
+    margin-left: 1.25rem;
+    padding-left: 1.5rem;
+    border-left: 1px solid #e3eaec;
+    height: 46px;
+  }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 46px;
+    padding: 0 1.3rem;
+    border-radius: 12px;
+    background: var(--naranja-oscuro);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    box-shadow: 0 8px 18px rgba(184, 83, 43, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  }
+
+  .nav-cta:hover {
+    color: #fff;
+    background: #a54a26;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(184, 83, 43, 0.34);
+  }
+
+  .nav-cta:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(184, 83, 43, 0.25);
+  }
+}

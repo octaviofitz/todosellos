@@ -9,6 +9,9 @@ import CartModal from "../Productos/CartModal/CartModal";
 
 import './navbar.css';
 
+const WHATSAPP_URL =
+  'https://api.whatsapp.com/send?phone=+541150381057&text=Hola 😁, vengo de la página web. Quisiera realizar una consulta: ';
+
 function BasicNavbar() {
   const { cart } = useCart();
   const totalItems = cart.reduce((acc, item) => acc + item.quantity, 0);
@@ -23,6 +26,9 @@ function BasicNavbar() {
 
   const location = useLocation();
   const navigate = useNavigate();
+
+  // Marca "Productos" como activo dentro de categorías y productos
+  const enProductos = /^\/(categoria|producto)\//.test(location.pathname);
 
   // Utilidad: scroll robusto con reintentos hasta que el nodo exista
   const scrollWhenReady = (id) => {
@@ -67,12 +73,24 @@ function BasicNavbar() {
 
   // Pequeña mejora: ícono del carrito como variable
   const CartIcon = (
-    <div className="cart-wrapper" onClick={handleShowCart} style={{ cursor: 'pointer' }}>
-      <span className="cart-emoji">🛒</span>
+    <button
+      type="button"
+      className="cart-wrapper"
+      onClick={handleShowCart}
+      aria-label={`Abrir carrito (${totalItems} ${totalItems === 1 ? 'producto' : 'productos'})`}
+    >
+      <svg className="cart-icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">
+        <path
+          d="M3 4h2l2.4 10.2a1.5 1.5 0 0 0 1.5 1.1h8.7a1.5 1.5 0 0 0 1.4-1.1L21 8H6.2"
+          fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"
+        />
+        <circle cx="9.5" cy="19.5" r="1.5" fill="currentColor" />
+        <circle cx="17" cy="19.5" r="1.5" fill="currentColor" />
+      </svg>
       {totalItems > 0 && (
-        <span className="cart-badge">{totalItems}</span>
+        <span className="cart-badge" aria-hidden="true">{totalItems}</span>
       )}
-    </div>
+    </button>
   );
 
   return (
@@ -95,6 +113,10 @@ function BasicNavbar() {
             onClick={() => setExpanded(false)}
           >
             <img src="/img/logos/logo.png" alt="Logo Todo Sellos" className="logo" />
+            <span className="marca">
+              <span className="marca-nombre">Todo Sellos</span>
+              <span className="marca-bajada">Fábrica de sellos · Lomas de Zamora</span>
+            </span>
           </Navbar.Brand>
 
           {/* MOBILE: carrito emoji + hamburguesa */}
@@ -111,7 +133,11 @@ function BasicNavbar() {
                 Nosotros
               </Nav.Link>
 
-              <NavDropdown title="Productos" id="basic-nav-dropdown">
+              <NavDropdown
+                title="Productos"
+                id="basic-nav-dropdown"
+                className={enProductos ? 'is-active' : ''}
+              >
                 {/* IMPORTANTE: cerrar el menú al clickear un item */}
                 <NavDropdown.Item as={Link} to="/categoria/sellos" onClick={() => setExpanded(false)}>
                   Sellos
@@ -128,15 +154,26 @@ function BasicNavbar() {
                 <NavDropdown.Item as={Link} to="/categoria/llaveros" onClick={() => setExpanded(false)}>
                   Llaveros
                 </NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/categoria/chapas" onClick={() => setExpanded(false)}>
+                  Chapas identificatorias
+                </NavDropdown.Item>
               </NavDropdown>
 
               <Nav.Link as={Link} to="/" onClick={goToSection('contacto')}>
                 Contacto
               </Nav.Link>
 
-              {/* Carrito emoji DESKTOP */}
-              <div className="d-none d-lg-flex align-items-center">
+              {/* Carrito + consulta DESKTOP */}
+              <div className="d-none d-lg-flex align-items-center nav-acciones">
                 {CartIcon}
+                <a
+                  href={WHATSAPP_URL}
+                  className="nav-cta"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i className="fab fa-whatsapp" aria-hidden="true"></i> Consultar
+                </a>
               </div>
             </Nav>
           </Navbar.Collapse>

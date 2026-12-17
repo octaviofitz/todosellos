@@ -1,53 +1,104 @@
-.ClientesDesktop{
-    display: none;
+.ClientesDesktop {
+  display: none;
 }
 
-@media (min-width: 1024px){
-  .ClientesDesktop{
-    display: block;         /* ← no inline */
-    padding: 1rem 4rem 0rem;
-    background: #fff;       /* fondo sólido para tapar cualquier cosa detrás */
-    position: relative;     /* crea contexto para z-index */
-    isolation: isolate;     /* nuevo stacking context, evita “sangrados” */
-    z-index: 10;            /* por encima de adornos vecinos */
-    overflow: hidden;       /* por si algo asoma desde los bordes */
+@media (min-width: 1024px) {
+  .ClientesDesktop {
+    display: block;
+    padding: 5.5rem 0 5rem;
+    background: #fff;
+    position: relative;
+    isolation: isolate;
+    z-index: 10;
+    overflow: hidden;
+  }
+
+  .ClientesDesktop .encabezado {
+    max-width: 1200px;
+    margin: 0 auto 3rem;
+    padding: 0 3rem;
+    text-align: center;
+  }
+
+  .ClientesDesktop .encabezado .section-eyebrow::after {
+    content: "";
+    width: 2rem;
+    height: 2px;
+    background: var(--naranja);
+    border-radius: 2px;
   }
 
   .ClientesDesktop .titulo {
-    padding: 2vw 2vw 1vw;
+    margin: 0;
     font-size: 3.5rem;
-    font-weight: 600;
+    font-weight: 800;
     text-transform: uppercase;
     color: var(--azul);
-    margin-bottom: 2rem;
   }
 
-  .ClientesDesktop .logos {
+  /* Cinta de logos con bordes difuminados */
+  .ClientesDesktop .marquee {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  }
+
+  .ClientesDesktop .marquee-track {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
     gap: 2rem;
-    margin-bottom: 4rem;
-    padding: 2rem 4rem;
+    width: max-content;
+    padding: 1rem 0;
+    animation: desplazar 35s linear infinite;
+  }
+
+  .ClientesDesktop .marquee:hover .marquee-track,
+  .ClientesDesktop .marquee:focus-within .marquee-track {
+    animation-play-state: paused;
+  }
+
+  .ClientesDesktop .logo-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 220px;
+    height: 120px;
+    padding: 1.25rem 1.5rem;
+    background: #fff;
+    border: 1px solid #e6eef0;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(79, 109, 122, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
 
   .ClientesDesktop .img {
-    max-height: 80px;
-    width: auto;
+    max-height: 70px;
+    max-width: 100%;
     object-fit: contain;
-    display: block;
+    filter: grayscale(1);
+    opacity: 0.65;
+    transition: filter 0.3s ease, opacity 0.3s ease;
+  }
+
+  .ClientesDesktop .logo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(79, 109, 122, 0.16);
+  }
+
+  .ClientesDesktop .logo-card:hover .img {
+    filter: none;
+    opacity: 1;
+  }
+
+  @keyframes desplazar {
+    to { transform: translateX(calc(-50% - 1rem)); }
   }
 }
 
-@media (min-width: 1440px){
-  .ClientesDesktop{
-    padding: 1rem 5vw 0rem;
-  }
-  .ClientesDesktop .titulo{
-    padding: 3vw 8vw 1.75vw;
-    font-size: 3.5rem;
+@media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
+  .ClientesDesktop .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: auto;
   }
 }
-
-  

@@ -74,6 +74,7 @@ const Contacto = () => {
     <section className="contacto" id="contacto">
       <div className="container-contacto">
         <div className="texto-contacto">
+          <span className="section-eyebrow">Hablemos</span>
           <h3 className="contacto-title">CONTACTO</h3>
           <p className="contacto-data">
             En TODO SELLOS queremos ayudarte a materializar tus ideas. Completá el formulario y nuestro equipo se pondrá en contacto para responder tus consultas y ofrecerte la mejor atención personalizada.
@@ -88,6 +89,7 @@ const Contacto = () => {
               Todo Sellos <i className="fab fa-instagram" aria-hidden="true"></i>
             </a>
           </p>
+
         </div>
 
         <div className="formulario-contacto">

@@ -13,7 +13,7 @@ export default function CartModal({ show, handleClose }) {
   const { cart = [], removeFromCart } = useCart();
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [payment, setPayment] = useState("efectivo");
+  const [payment, setPayment] = useState("Efectivo");
 
   const total = cart.reduce((acc, item) => acc + item.price * item.quantity, 0);
 
@@ -42,22 +42,28 @@ export default function CartModal({ show, handleClose }) {
   };
 
   return (
-    <Modal show={show} onHide={handleClose}>
+    <Modal show={show} onHide={handleClose} centered dialogClassName="cart-modal">
       {/* Usamos las props */}
       <Modal.Header closeButton>
         <Modal.Title>Tu carrito</Modal.Title>
       </Modal.Header>
       <Modal.Body>
         {cart.length === 0 ? (
-          <p>El carrito está vacío.</p>
+          <div className="cart-vacio">
+            <p>El carrito está vacío.</p>
+            <p className="cart-vacio-sub">Explorá nuestros productos y agregá lo que necesites.</p>
+          </div>
         ) : (
           <>
             {/* Lista de productos */}
             <div className="space-y-3">
               {cart.map((item) => (
                 <div key={item.id} className="cart-item">
+                  {item.image && (
+                    <img src={item.image} alt="" className="cart-item-img" />
+                  )}
                   <span className="cart-item-title">
-                    {item.title} x {item.quantity}
+                    {item.title} <span className="cart-item-qty">x {item.quantity}</span>
                   </span>
                   <span className="cart-item-subtotal">
                     <strong>
@@ -65,9 +71,11 @@ export default function CartModal({ show, handleClose }) {
                     </strong>
                   </span>
                   <Button
-                    variant="danger"
+                    variant="outline-danger"
                     size="sm"
+                    className="cart-item-quitar"
                     onClick={() => removeFromCart(item.id)}
+                    aria-label={`Quitar ${item.title}`}
                   >
                     Quitar
                   </Button>
@@ -78,12 +86,16 @@ export default function CartModal({ show, handleClose }) {
             <hr />
 
             {/* Total */}
-            <div className="cart-total">Total: ${formatCurrency(total)}</div>
+            <div className="cart-total">
+              <span>Total</span>
+              <span>${formatCurrency(total)}</span>
+            </div>
 
             {/* Formulario */}
             <div className="mt-3">
-              <label className="form-label">Tu nombre</label>
+              <label className="form-label" htmlFor="cart-nombre">Tu nombre</label>
               <input
+                id="cart-nombre"
                 type="text"
                 className="form-control"
                 value={name}
@@ -92,8 +104,9 @@ export default function CartModal({ show, handleClose }) {
               />
             </div>
             <div className="mt-3">
-              <label className="form-label">Número de contacto</label>
+              <label className="form-label" htmlFor="cart-telefono">Número de contacto</label>
               <input
+                id="cart-telefono"
                 type="tel"
                 className="form-control"
                 value={phone}
@@ -102,8 +115,9 @@ export default function CartModal({ show, handleClose }) {
               />
             </div>
             <div className="mt-3">
-              <label className="form-label">Método de pago</label>
+              <label className="form-label" htmlFor="cart-pago">Método de pago</label>
               <select
+                id="cart-pago"
                 className="form-select"
                 value={payment}
                 onChange={(e) => setPayment(e.target.value)}
@@ -123,10 +137,11 @@ export default function CartModal({ show, handleClose }) {
         {cart.length > 0 && (
           <Button
             variant="success"
+            className="cart-pedido"
             onClick={handleOrder}
             disabled={!name || !phone}
           >
-            Realizar pedido
+            <i className="fab fa-whatsapp" aria-hidden="true"></i> Realizar pedido
           </Button>
         )}
       </Modal.Footer>

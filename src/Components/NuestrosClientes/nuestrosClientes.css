@@ -1,63 +1,70 @@
-.ClientesMobile{
-    margin: 2rem 0;
-  }
-  
-  .ClientesMobile .titulo{
-    padding: 2vw 10vw;
-    font-size: 2.25rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    color: var(--azul);
-    margin-bottom: 0.2rem;
-  }
-  
-  
-  /* Marco con tamaño consistente: NO genera saltos de altura */
-  .ClientesMobile .carrusel .slide-frame {
-    width: 80vw;        /* ajustá a gusto */
-    max-width: 520px;   /* opcional para no crecer demasiado */
-    margin: 0 auto 1rem;
-    aspect-ratio: 4 / 3; /* 1/1 (cuadrado), 16/9, etc. */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #fff;   /* por si el logo tiene transparencia */
-    overflow: hidden;   /* por si acaso */
-  }
-  
-  /* La imagen se adapta sin deformarse ni salirse del marco */
-  .ClientesMobile .carrusel .slide-img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain; /* para logos: no recorta */
-    display: block;
-  }
-  
-  /* Si usás captions, que no alteren el alto del slide */
-  .ClientesMobile .carrusel .carousel-caption {
-    position: static;   /* o ponelo en absolute si querés superpuesto */
-    padding-top: .5rem;
-  }
-  
+.ClientesMobile {
+  padding: 3.5rem 0 2.5rem;
+  background: #fff;
+}
 
-  @media (min-width: 768px) {
-  
-    .ClientesMobile .titulo{
-      margin-bottom: 0rem;
-    }
-    
-    .ClientesMobile .carrusel .slide-img {
-      width: 80%;
-      height: 80%;
-      object-fit: contain; /* para logos: no recorta */
-      display: block;
-    }
-  }
+.ClientesMobile .encabezado {
+  padding: 0 1.5rem;
+  margin-bottom: 1.75rem;
+}
 
+.ClientesMobile .titulo {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 2.75rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--azul);
+}
 
-  
-  @media (min-width: 1024px) {
-    .ClientesMobile{
-      display: none;
-    }
+/* Marco con tamaño consistente: NO genera saltos de altura */
+.ClientesMobile .carrusel .slide-frame {
+  width: 80vw;
+  max-width: 520px;
+  margin: 0 auto 3rem;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid #e6eef0;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(79, 109, 122, 0.12);
+  overflow: hidden;
+}
+
+.ClientesMobile .carrusel .slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.ClientesMobile .carrusel .carousel-indicators [data-bs-target] {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 0;
+  background-color: var(--azul);
+}
+
+.ClientesMobile .carrusel .carousel-indicators .active {
+  background-color: var(--naranja);
+}
+
+.ClientesMobile .carrusel .carousel-caption {
+  position: static;
+  padding-top: .5rem;
+}
+
+@media (min-width: 768px) {
+  .ClientesMobile .encabezado {
+    padding: 0 8vw;
   }
+}
+
+@media (min-width: 1024px) {
+  .ClientesMobile {
+    display: none;
+  }
+}

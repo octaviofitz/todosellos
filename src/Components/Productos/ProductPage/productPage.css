@@ -1,259 +1,281 @@
+.productoDetalle {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 5rem;
+}
+
+/* Botón volver */
 .contenedor-botonatras {
-    display: flex;
-    justify-content: flex-end; /* alinea a la derecha */
-    margin: 1rem 1.5rem 0 1.5rem; /* separa del borde */
-  }
-  
-  .botonatras {
-    color: var(--naranja) !important;
-    text-decoration: none !important;
-    font-size: 1.1rem;
-    font-weight: 600!important;
-    margin-bottom: -1rem;
-  }
-  
-  .botonatras:hover {
-    color: #fff !important;
-    text-decoration: none !important;
-    font-weight: 400!important;
-  }
-  
-
-
-
-.productPage{
-    padding: 5vw;
-    margin: 2rem 1rem 5rem;
-    background-color: #eff3f3;
-    border-radius: 10px;
-    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 1rem;
 }
 
-.productPage .img{
-    width: 80vw;
-    border-radius: 10px;
-    display: flex;
-    justify-content: center;
-    margin: 1.25rem auto 1rem;
+.botonatras {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.4rem 0.9rem !important;
+  border-radius: 999px !important;
+  color: var(--azul) !important;
+  font-size: 1rem;
+  font-weight: 700 !important;
+  text-decoration: none !important;
 }
 
-.productPage .titulo{
-    text-align: left;
-    margin-left: 2vw;
-    text-transform: uppercase;
-    font-weight: 600;
-    font-size: 6vw;
-    margin-top: 0.5rem;
+.botonatras:hover {
+  background: rgba(79, 109, 122, 0.1) !important;
+  color: var(--naranja-oscuro) !important;
 }
 
-.productPage .precio{
-    font-weight: 600;
-    margin-left: 1vw;
-    font-size: 7vw;
+/* Tarjeta principal */
+.productPage {
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid #e6eef0;
+  border-radius: 22px;
+  box-shadow: 0 14px 40px rgba(79, 109, 122, 0.12);
 }
 
-.productPage .boton-carrito{
-    background-color: var(--naranja);
-    border-radius: 10px;
-    width: 50vw;
-    max-width: 190px;
-    margin-left: 0.5vw;
-    padding: 0.55rem 0;
-    margin-top: -0.25rem;
-    border: none;
-    text-align: left;
-    padding-left: 0.75rem;
+.productPage .contenedorImagen {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f4f8f8;
 }
 
-.productPage .formaPago{
-    font-weight: 400;
-    margin-left: 1vw;
-    font-size: 1.1rem;
-    margin-top: -0.65rem;
+.productPage .img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
 }
 
-.productPage .caracteristicas{
-  font-weight: 600;
-  margin-left: 1vw;
-  margin-top: 1.5rem;
+.productPage .contenedorData {
+  padding: 1.5rem 0.25rem 0;
+}
+
+.productPage .titulo {
+  margin: 0;
+  font-size: clamp(1.5rem, 3.2vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #26343b;
+}
+
+.productPage .precio {
+  margin: 1rem 0 0.25rem;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 900;
+  color: var(--azul);
+}
+
+.productPage .formaPago {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #4a5a62;
+}
+
+.productPage .medios-pago {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+}
+
+.productPage .medios-pago li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  background: #eff3f3;
+  color: var(--azul);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.productPage .boton-carrito {
+  width: 100%;
+  min-height: 52px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--naranja-oscuro);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  box-shadow: 0 10px 24px rgba(184, 83, 43, 0.3);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.productPage .boton-carrito:hover {
+  transform: translateY(-2px);
+}
+
+.productPage .boton-carrito:active {
+  transform: scale(0.98);
+}
+
+/* Características */
+.productPage .containerCaracteristicas {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f6f9f9;
+  border-radius: 16px;
+}
+
+.productPage .caracteristicas {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--azul);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.productPage .descripcion {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.75;
+  color: #33424a;
+}
+
+/* Producto inexistente */
+.producto-no-encontrado {
+  max-width: 600px;
+  margin: 3rem auto 5rem;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  background: #eff3f3;
+  border-radius: 18px;
   font-size: 1.15rem;
-  border-top: 1px solid rgb(212, 212, 212);
-  padding-top: 1rem;
 }
 
-.productPage .descripcion{
-    margin-left: 1vw;
-    margin-top: 0.75rem;
-    font-size: 1.1rem;
+.producto-no-encontrado a {
+  color: var(--azul);
+  font-weight: 700;
 }
 
-
-
-
-.btn-back {
-    font-size: 1.2rem;
-    margin-bottom: 15px;
-    text-decoration: none;
-    color: #333;
+@media (min-width: 768px) {
+  .productPage {
+    padding: 2rem;
   }
-  
-  .btn-back:hover {
-    color: #000;
-    text-decoration: underline;
-  }
-  
-  @media(min-width: 768px){
-    
-    .productPage{
-      margin: 2rem 5vw;
-    }
+}
 
-    .botonatras {
-     margin-right: 8vw;
-    }
-
-    .productPage .titulo{
-      font-size: 4vw;
-      margin-top: 2rem;
-      margin-left: 0.5rem;
-    }
-
-    .productPage .img{
-      width: 60vw;
-    }
-
-    .productPage .precio{
-      font-size: 3.5vw;
-    }
-
-    .productPage .formaPago{
-      font-size: 2.5vw;
-    }
+@media (min-width: 1024px) {
+  .productoDetalle {
+    padding: 2rem 3rem 6rem;
   }
 
-  @media(min-width: 1024px){
-
-    .productPage{
-      margin: 2rem 10vw;
-    }
-  
-    .productPage .conteinerGeneral{
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      padding: 0 3rem;
-      gap: 4rem; /* separación entre columnas */
-    }
-  
-    .productPage .contenedorImagen{
-      flex: 0 0 35vw; /* 👈 columna fija en 40vw */
-      display: flex;
-      justify-content: center;
-    }
-  
-    .productPage .contenedorImagen .img{
-      width: 100%;   /* la imagen ocupa toda la columna */
-      max-width: 35vw;
-      border-radius: 10px;
-    }
-  
-    .productPage .contenedorData{
-      flex: 1;        /* el resto del espacio para los textos */
-      max-width: 600px;
-    }
-  
-    .productPage .titulo{
-      font-size: 2vw;
-      margin-top: 2rem;
-      margin-left: 0.5rem;
-    }
-  
-    .productPage .precio{
-      font-size: 2vw;
-    }
-  
-    .productPage .formaPago{
-      font-size: 1.5vw;
-    }
-
-    .productPage .boton-carrito{
-      width: 40vw;
-      max-width: 190px;
-      margin-left: 0.5vw;
-      padding: 0.55rem 0;
-      text-align: left;
-      padding-left: 0.75rem;
-      font-size: 1.15rem;
+  .productPage {
+    padding: 2.5rem;
   }
 
-  .productPage .containerCaracteristicas{
-    padding: 1rem 3rem 0;
+  .productPage .conteinerGeneral {
+    display: grid;
+    grid-template-columns: minmax(0, 400px) 1fr;
+    gap: 3.5rem;
+    align-items: center;
   }
 
-  .productPage .containerCaracteristicas .caracteristicas{
-    margin-bottom: 1rem;
-    padding-top: 1.5rem;
-  }
-  
-  }
-  
-
-  @media(min-width: 1440px){
-    .productPage{
-      margin: 2rem 12vw 6rem;
-    }
-
-    .botonatras {
-      margin-right: 11vw;
-      margin-bottom: 0.25rem;
-     }
-
-    .productPage .contenedorImagen{
-      flex: 0 0 30vw; /* 👈 columna fija en 40vw */
-      display: flex;
-      justify-content: center;
-    }
-  
-    .productPage .contenedorImagen .img{
-      width: 100%;   /* la imagen ocupa toda la columna */
-      max-width: 25vw;
-      border-radius: 10px;
-    }
-
-    .productPage .titulo{
-      font-size: 2rem;
-      margin-top: 2rem;
-      margin-left: 0.5rem;
-    }
-  
-    .productPage .precio{
-      font-size: 1.8rem;
-      margin-left: 0.5rem;
-      margin-top: 1rem;
-    }
-  
-    .productPage .formaPago{
-      font-size: 1.25rem;
-      margin-left: 0.5rem;
-    }
-
-    .productPage .boton-carrito{
-      margin-top: 1rem;
+  .productPage .contenedorData {
+    padding: 0;
   }
 
-  .productPage .containerCaracteristicas{
-    padding: 1rem 5rem 0;
+  .productPage .boton-carrito {
+    width: auto;
+    padding: 0 3rem;
   }
 
-  .productPage .containerCaracteristicas .caracteristicas{
-    font-size: 2rem;
-    margin-top: 2rem;
-    padding-top: 1.5rem;
+  .productPage .containerCaracteristicas {
+    margin-top: 2.5rem;
+    padding: 2rem 2.25rem;
   }
+}
 
-  .productPage .containerCaracteristicas .descripcion{
-    font-size: 1.35rem;
-    margin-top: 1.5rem;
-  }
+/* Galería: miniaturas debajo de la imagen principal */
+.galeria-miniaturas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
 
+.galeria-miniatura {
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f4f8f8;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.galeria-miniatura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.galeria-miniatura:hover,
+.galeria-miniatura.is-activa {
+  opacity: 1;
+}
+
+.galeria-miniatura.is-activa {
+  border-color: var(--naranja-oscuro);
+}
+
+/* Flechas sobre la imagen principal */
+.galeria-flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  color: #1c282e;
+  box-shadow: 0 2px 8px rgba(28, 40, 46, 0.15);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.galeria-flecha:hover {
+  background: #fff;
+  color: var(--naranja-oscuro);
+}
+
+.galeria-flecha--izq { left: 0.4rem; }
+.galeria-flecha--der { right: 0.4rem; }
+
+.galeria-contador {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(28, 40, 46, 0.6);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+@media (min-width: 1024px) {
+  .galeria-miniatura {
+    width: 64px;
+    height: 64px;
   }
+}

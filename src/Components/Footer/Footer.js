@@ -24,12 +24,13 @@ function Footer() {
                     target="_blank" 
                     rel="noopener noreferrer"
                   >
-                    Mariano Boedo 438, Lomas de Zamora 📍
+                    <i className="fas fa-map-marker-alt" aria-hidden="true"></i> Mariano Boedo 438, Lomas de Zamora
                   </a>
                   </p>  
-          <p className='texto'>Lunes a viernes de 9 a 17HS ⏱️</p>
+ <p className='texto'><i className="far fa-clock" aria-hidden="true"></i> Lunes a viernes de 9 a 17 hs</p>
            </div>
-          
+           <p className='copy'>© {new Date().getFullYear()} Todo Sellos · Fábrica de sellos, grabados y cortes láser</p>
+
         </footer>
     );
 }

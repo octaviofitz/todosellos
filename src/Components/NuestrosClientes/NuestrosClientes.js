@@ -2,14 +2,21 @@
 import Carousel from 'react-bootstrap/Carousel';
 import './nuestrosClientes.css';
 
+// Si el usuario pidió reducir animaciones, el carrusel no avanza solo
+const reducirMovimiento =
+  typeof window !== 'undefined' &&
+  window.matchMedia &&
+  window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 function NoTransitionExample() {
   return (
     <section className='ClientesMobile'>
-      <div>
+      <div className='encabezado'>
+        <span className='section-eyebrow'>Confían en nosotros</span>
         <h3 className='titulo'>Clientes satisfechos</h3>
       </div>
 
-      <Carousel slide={false} className='carrusel'>
+      <Carousel slide={false} className='carrusel' variant='dark' interval={reducirMovimiento ? null : 3000}>
         <Carousel.Item>
           <div className="slide-frame">
             <img className="slide-img" src="/img/index/clientes/MunicipioLomas.webp" alt="Municipio de Lomas" />

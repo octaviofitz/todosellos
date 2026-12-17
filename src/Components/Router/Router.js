@@ -14,6 +14,7 @@ import Contacto from '../Contacto/Contacto';
 import NuestrosClientes from '../NuestrosClientes/NuestrosClientes'
 import ProductPage from '../Productos/ProductPage/ProductPage'; 
 import ClientesDesktop from '../NuestrosClientesDesktop/ClientesDesktop';
+import RevealOnScroll from '../Utilidades/Reveal/RevealOnScroll';
 
 
 function Router() {
@@ -22,6 +23,7 @@ function Router() {
           <CartProvider>
       <BrowserRouter>
         <ScrollToTop />
+        <RevealOnScroll />
         <BotonWP />
         <header>
           <Navbar />

@@ -79,16 +79,18 @@ const Contacto = () => {
           <p className="contacto-data">
             En TODO SELLOS queremos ayudarte a materializar tus ideas. Completá el formulario y nuestro equipo se pondrá en contacto para responder tus consultas y ofrecerte la mejor atención personalizada.
           </p>
-          <p className='contacto-data'>
-            También podés encontrarnos en nuestro Instagram:&nbsp;
-            <a
-              href="https://www.instagram.com/todosellos438/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Todo Sellos <i className="fab fa-instagram" aria-hidden="true"></i>
-            </a>
-          </p>
+          <a
+            className="contacto-instagram"
+            href="https://www.instagram.com/todosellos438/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i className="fab fa-instagram" aria-hidden="true"></i>
+            <span>
+              <small>También estamos en Instagram</small>
+              @todosellos438
+            </span>
+          </a>
 
         </div>
 
